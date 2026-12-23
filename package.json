@@ -1,0 +1,19 @@
+{
+  "name": "wx-canvas-kit",
+  "version": "1.0.0",
+  "description": "Plain JavaScript helpers shared by WeChat mini games: key-value storage, rewarded-video gate, short haptics, open-data bridge, scene backdrop painting.",
+  "type": "module",
+  "exports": {
+    "./storage": "./src/storage.js",
+    "./reward-gate": "./src/reward-gate.js",
+    "./haptics": "./src/haptics.js",
+    "./open-data": "./src/open-data.js",
+    "./backdrop": "./src/backdrop.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
